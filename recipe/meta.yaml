@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-system-metrics" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_system_metrics-{{ version }}.tar.gz
-  sha256: 58fd7b915d6c12ab643b1575df64429e0b267fd266bccaa074fffaaef744ce61
+  sha256: 68345bd05429584c0011939c1a6df66685633cbac2ba0764b52a7565202b7baa
 
 build:
   noarch: python
